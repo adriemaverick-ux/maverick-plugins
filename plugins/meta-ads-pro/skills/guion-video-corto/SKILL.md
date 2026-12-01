@@ -3,6 +3,8 @@ name: guion-video-corto
 description: 'Usar para escribir guiones de video corto (Reels/Stories) para Meta Ads en formatos UGC problema-solución, demostración de producto, recorrido inmobiliario, testimonio/founder y estático. Gatillos - "guion", "script", "video de 30 segundos", "Reels", "UGC script", "guion de recorrido".'
 ---
 
+> **⭐ Hook visual (Adrie, 2026-12-01):** el título en pantalla **no es genérico** (si sirve en otro video, se rehace), **no repite la voz sino que la completa** y **despierta dolor y curiosidad a la vez** (nombra algo concreto que el dueño pierde o regala y deja un hueco que la voz cierra). Se entregan 3 títulos con su pareja hablada. Regla completa y pruebas: skill `reglas-guiones-marca-personal`.
+
 > **⭐ Guion híbrido (Adrie, 2026-12-01):** cuando el guion es para que Adrie hable a cámara, no se le entrega texto corrido: **gancho literal + mapa del medio (3 a 5 viñetas) + cierre literal**, y toda cifra, claim, límite honesto o rótulo también literal para revisarlo. Él cuenta el medio con sus palabras. Redactado entero solo si lo pide o si hace falta para una voz de IA. Ver `reglas-guiones-marca-personal`.
 
 # Guion de video corto

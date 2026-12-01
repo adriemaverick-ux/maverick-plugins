@@ -3,6 +3,8 @@ name: hooks-taxonomia-y-estructura
 description: 'Clasifica y estructura ganchos (hooks) de apertura para video, texto y anuncio. Usar cuando haya que elegir el tipo de gancho, armar los primeros 3 segundos o revisar por qué una apertura no detiene a nadie. Gatillos - "hook", "gancho", "primeros segundos", "tipos de hook", "opening line".'
 ---
 
+> **⭐ Hook visual (Adrie, 2026-12-01):** el título en pantalla **no es genérico** (si sirve en otro video, se rehace), **no repite la voz sino que la completa** y **despierta dolor y curiosidad a la vez** (nombra algo concreto que el dueño pierde o regala y deja un hueco que la voz cierra). Se entregan 3 títulos con su pareja hablada. Regla completa y pruebas: skill `reglas-guiones-marca-personal`.
+
 > **⭐ Regla de hooks vigente (Adrie, 2026-11-19):** el hook es **crudo, directo y resalta el dolor de forma creativa y medible** (rubro + «puede estar» + pérdida concreta con cuenta en el cuerpo). **Prohibido el hook de «cifra + pregunta»** («Cobras $100. ¿Cuánto te queda?»), también como texto en pantalla. Detalle y ejemplos: skill `hooks-escalera-y-hook-del-icp`.
 
 # Taxonomía y estructura de un gancho
@@ -28,7 +30,7 @@ Elegir el tipo de gancho correcto para la persona y el momento, y armar los prim
 ## Pasos
 1. Define quién (perfil concreto) y en qué nivel de conciencia está: no ve el problema (curiosidad o escena), lo ve (dolor), busca solución (promesa), compara (prueba), ya está listo (siguiente paso).
 2. Elige UN tipo; combinar dos está bien si caben en una frase (por ejemplo "Si eres X" + pregunta).
-3. Alinea las tres capas: visual (primer fotograma que muestre el tema aun sin sonido), verbal (primera frase directa al tema), texto en pantalla (3 a 8 palabras). Las tres dicen lo mismo.
+3. Alinea las tres capas: visual (primer fotograma que muestre el tema aun sin sonido), verbal (primera frase directa al tema), texto en pantalla (3 a 8 palabras). Las tres apuntan al mismo dolor y al mismo tema, pero **el texto en pantalla no copia la frase hablada: la completa** (abre la herida o la pregunta y la voz la cierra). Ver «Hook visual» en `reglas-guiones-marca-personal`.
 4. Deja el vacío de curiosidad cerrado en la misma pieza: lo prometido se cumple.
 5. Pasa al contenido con contexto mínimo (una frase: para quién y qué resultado), no con presentación.
 6. Si el canal es otro, ve a `hooks-por-formato`; si es para bajar el tono, a `hooks-metodo-6-pasos-natural`.

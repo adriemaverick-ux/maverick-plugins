@@ -3,6 +3,8 @@ name: hooks-por-tipo
 description: 'Usar cuando se necesiten ganchos (primeros 3 segundos o primera línea) para anuncios de Meta, por tipo psicológico y adaptados a mueble/hogar, inmobiliaria o genéricos. Gatillos - "hooks", "ganchos", "primeros 3 segundos", "ideas de apertura", "write hooks", "scroll stopper".'
 ---
 
+> **⭐ Hook visual (Adrie, 2026-12-01):** el título en pantalla **no es genérico** (si sirve en otro video, se rehace), **no repite la voz sino que la completa** y **despierta dolor y curiosidad a la vez** (nombra algo concreto que el dueño pierde o regala y deja un hueco que la voz cierra). Se entregan 3 títulos con su pareja hablada. Regla completa y pruebas: skill `reglas-guiones-marca-personal`.
+
 > **⭐ Regla de hooks vigente (Adrie, 2026-11-19):** el hook es **crudo, directo y resalta el dolor de forma creativa y medible** (rubro + «puede estar» + pérdida concreta con cuenta en el cuerpo). **Prohibido el hook de «cifra + pregunta»** («Cobras $100. ¿Cuánto te queda?»), también como texto en pantalla. Detalle y ejemplos: skill `hooks-escalera-y-hook-del-icp`.
 
 # Hooks por tipo

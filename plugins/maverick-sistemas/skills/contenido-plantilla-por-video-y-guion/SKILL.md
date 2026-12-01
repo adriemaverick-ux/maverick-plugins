@@ -3,6 +3,8 @@ name: contenido-plantilla-por-video-y-guion
 description: 'Estructura y escribe el guion de un video en cámara de Maverick Sistemas (gancho, situación del dueño, un paso práctico, CTA). Usar al pedir "guion de video", "script", "estructura de Reel" o "video largo de YouTube".'
 ---
 
+> **⭐ Hook visual (Adrie, 2026-12-01):** el título en pantalla **no es genérico** (si sirve en otro video, se rehace), **no repite la voz sino que la completa** y **despierta dolor y curiosidad a la vez** (nombra algo concreto que el dueño pierde o regala y deja un hueco que la voz cierra). Se entregan 3 títulos con su pareja hablada. Regla completa y pruebas: skill `reglas-guiones-marca-personal`.
+
 > **⭐ Guion híbrido (Adrie, 2026-12-01):** Adrie no lee guiones completos: los cuenta con sus palabras. Cada guion se entrega con **gancho literal + mapa del medio (3 a 5 viñetas de una línea) + cierre y CTA literales**; las cifras, el límite honesto y los rótulos también van literales. En las plantillas de abajo, lo que dice «situación» y «paso práctico» va como idea, no como texto. El guion redactado entero solo si lo pide. Ver `reglas-guiones-marca-personal`.
 
 # Plantilla por video y guion

@@ -3,6 +3,8 @@ name: copy-guion-en-camara-oral
 description: 'Escribe guiones de video corto en cámara (30-60 s) en lenguaje oral, para que Adrie los diga natural. Usar al preparar un Reel, Short o parte de un video largo. Gatillos - "guion", "Reel", "video en cámara", "cómo lo digo", "script for camera".'
 ---
 
+> **⭐ Hook visual (Adrie, 2026-12-01):** el título en pantalla **no es genérico** (si sirve en otro video, se rehace), **no repite la voz sino que la completa** y **despierta dolor y curiosidad a la vez** (nombra algo concreto que el dueño pierde o regala y deja un hueco que la voz cierra). Se entregan 3 títulos con su pareja hablada. Regla completa y pruebas: skill `reglas-guiones-marca-personal`.
+
 > **⭐ Regla permanente (Adrie, 2026-11-23):** todo guion de su marca personal suena a **una conversación real entre personas**, no a texto hecho para sacar vistas: situaciones reconocibles, opiniones claras, sin dramatismo ni lenguaje de IA, sin tutorial ni venta en cada video, sin fingir experiencia operativa (escenas hipotéticas) y **sin repetir en voz el hook que ya va en pantalla**. Ver la skill `reglas-guiones-marca-personal`.
 
 > **⭐ Guion híbrido (Adrie, 2026-12-01):** Adrie no lee guiones completos: los usa de referencia y los cuenta con sus palabras. Se entrega **gancho literal + mapa del medio (3 a 5 viñetas de una línea) + cierre literal**; las cifras, el límite honesto y los rótulos también van literales. El guion redactado entero solo si lo pide. En los pasos de abajo, «escribe» y «graba» se leen así: se escribe el mapa y se graba hablando. Detalle en `reglas-guiones-marca-personal`.

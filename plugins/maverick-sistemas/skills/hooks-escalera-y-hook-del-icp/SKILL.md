@@ -3,6 +3,8 @@ name: hooks-escalera-y-hook-del-icp
 description: 'Sistema de hooks de Maverick, siempre el mismo - hook que llama al ICP con su rubro y su dato ("Tu empresa de [rubro], ¿sabe [dato] en este momento?"), punto de no retorno, tres versiones por pieza (identificación, pregunta, mini-historia) y escalera mal/buen/gran hook. Usar al escribir o revisar cualquier hook, título inicial o primera frase de un video, post o anuncio. Gatillos - "hook", "gancho", "primera frase", "mal hook buen hook gran hook", "ICP".'
 ---
 
+> **⭐ Hook visual (Adrie, 2026-12-01):** el título en pantalla **no es genérico** (si sirve en otro video, se rehace), **no repite la voz sino que la completa** y **despierta dolor y curiosidad a la vez** (nombra algo concreto que el dueño pierde o regala y deja un hueco que la voz cierra). Se entregan 3 títulos con su pareja hablada. Regla completa y pruebas: skill `reglas-guiones-marca-personal`.
+
 # Hooks de Maverick (un solo sistema)
 
 Fuente en la bóveda: `03 - Go-to-market/Sistema de hooks y guiones - índice`, `Plantilla de guion de 9 bloques` y la ficha `Instagram carrusel - Mal hook, buen hook, gran hook`. Regla de Adrie: **siempre el mismo sistema** (ver `no-improvisar`).

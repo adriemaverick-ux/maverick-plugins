@@ -3,6 +3,8 @@ name: contenido-ganchos-para-duenos-de-servicios
 description: 'Genera y prueba ganchos (primeros segundos) para dueños de empresas de mantenimiento B2B (saneamiento, mantenimiento técnico, equipos y consumibles). Usar al pedir "ganchos", "hooks", "primeras frases", "variantes de apertura" o cuando un video tiene poca retención inicial.'
 ---
 
+> **⭐ Hook visual (Adrie, 2026-12-01):** el título en pantalla **no es genérico** (si sirve en otro video, se rehace), **no repite la voz sino que la completa** y **despierta dolor y curiosidad a la vez** (nombra algo concreto que el dueño pierde o regala y deja un hueco que la voz cierra). Se entregan 3 títulos con su pareja hablada. Regla completa y pruebas: skill `reglas-guiones-marca-personal`.
+
 # Ganchos para dueños de servicios
 
 ## Objetivo

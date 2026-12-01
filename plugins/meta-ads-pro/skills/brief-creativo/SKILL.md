@@ -3,6 +3,8 @@ name: brief-creativo
 description: 'Usar para redactar el brief creativo de un anuncio o batería de anuncios de Meta, con objetivo, insight, concepto, hooks, prueba, oferta, CTA, specs y plan de prueba. Gatillos - "brief creativo", "creative brief", "preparar brief para el editor/creador", "brief de anuncio".'
 ---
 
+> **⭐ Hook visual (Adrie, 2026-12-01):** el título en pantalla **no es genérico** (si sirve en otro video, se rehace), **no repite la voz sino que la completa** y **despierta dolor y curiosidad a la vez** (nombra algo concreto que el dueño pierde o regala y deja un hueco que la voz cierra). Se entregan 3 títulos con su pareja hablada. Regla completa y pruebas: skill `reglas-guiones-marca-personal`.
+
 # Brief creativo
 
 ## Objetivo

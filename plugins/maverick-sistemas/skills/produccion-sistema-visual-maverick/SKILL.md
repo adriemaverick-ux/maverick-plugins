@@ -3,6 +3,8 @@ name: produccion-sistema-visual-maverick
 description: 'Reglas visuales de Maverick Sistemas para videos, Reels, overlays, carruseles y miniaturas (paletas dark y light, tipografías, componentes, zonas seguras). Usar con "diseño", "paleta", "overlay", "miniatura", "carrusel", "brand", "estilo visual".'
 ---
 
+> **⭐ Hook visual (Adrie, 2026-12-01):** el título en pantalla **no es genérico** (si sirve en otro video, se rehace), **no repite la voz sino que la completa** y **despierta dolor y curiosidad a la vez** (nombra algo concreto que el dueño pierde o regala y deja un hueco que la voz cierra). Se entregan 3 títulos con su pareja hablada. Regla completa y pruebas: skill `reglas-guiones-marca-personal`.
+
 # Sistema visual Maverick
 
 ## Objetivo

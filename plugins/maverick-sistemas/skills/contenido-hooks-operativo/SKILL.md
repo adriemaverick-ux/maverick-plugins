@@ -3,6 +3,8 @@ name: contenido-hooks-operativo
 description: 'Versión corta del método de ganchos para videos y mensajes de Maverick dirigidos a dueños de empresas de mantenimiento B2B. Usar al reescribir una apertura que suena técnica o genérica. Gatillos - "gancho", "hook", "primera frase", "suena robótico", "reescribe la apertura".'
 ---
 
+> **⭐ Hook visual (Adrie, 2026-12-01):** el título en pantalla **no es genérico** (si sirve en otro video, se rehace), **no repite la voz sino que la completa** y **despierta dolor y curiosidad a la vez** (nombra algo concreto que el dueño pierde o regala y deja un hueco que la voz cierra). Se entregan 3 títulos con su pareja hablada. Regla completa y pruebas: skill `reglas-guiones-marca-personal`.
+
 > **⭐ Regla de hooks vigente (Adrie, 2026-11-19):** el hook es **crudo, directo y resalta el dolor de forma creativa y medible** (rubro + «puede estar» + pérdida concreta con cuenta en el cuerpo). **Prohibido el hook de «cifra + pregunta»** («Cobras $100. ¿Cuánto te queda?»), también como texto en pantalla. Detalle y ejemplos: skill `hooks-escalera-y-hook-del-icp`.
 
 # Ganchos operativos para empresas de mantenimiento B2B

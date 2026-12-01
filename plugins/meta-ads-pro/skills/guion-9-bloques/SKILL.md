@@ -1,7 +1,9 @@
 ---
 name: guion-9-bloques
-description: 'Plantilla oficial de guiones de Maverick (Formato C: pizarra estática larga que Adrie desliza, con su cara en una burbuja redonda) basada en el esqueleto de 9 bloques - gancho, punto de no retorno, bloque 1, gancho 2, bloque 2, gancho 3, bloque 3, cierre y CTA. El hook llama al ICP con su rubro y el punto de no retorno hace que el dueño se lo note. Usar al escribir cualquier guion de Reel, Short o video de Maverick. Gatillos - "guion", "script", "plantilla de guion", "9 bloques", "pieza", "hook".'
+description: 'Plantilla oficial de guiones de Maverick (Formato C: pizarra estática larga que Adrie desliza, con su cara en una burbuja redonda) con el esqueleto de 9 bloques: gancho, punto de no retorno, bloque 1, gancho 2, bloque 2, gancho 3, bloque 3, cierre y CTA. El hook llama al ICP con su rubro. Usar al escribir cualquier guion de Reel, Short o video de Maverick. Gatillos - "guion", "script", "9 bloques", "pieza", "hook".'
 ---
+
+> **⭐ Hook visual (Adrie, 2026-12-01):** el título en pantalla **no es genérico** (si sirve en otro video, se rehace), **no repite la voz sino que la completa** y **despierta dolor y curiosidad a la vez** (nombra algo concreto que el dueño pierde o regala y deja un hueco que la voz cierra). Se entregan 3 títulos con su pareja hablada. Regla completa y pruebas: skill `reglas-guiones-marca-personal`.
 
 > **⭐ Guion híbrido (Adrie, 2026-12-01):** Adrie no lee guiones completos: los cuenta con sus palabras. Siguen **literales** el hook, el punto de no retorno, las frases fijas, el cierre, el CTA, las cifras y los rótulos (por ejemplo «historia ilustrativa con IA»); lo que va entre ellas se entrega como **idea en una línea**. En un anuncio, todo lo que sea afirmación, límite honesto o promesa va literal para poder revisarlo antes de publicar. El guion redactado entero solo si lo pide o si hace falta para una voz de IA.
 

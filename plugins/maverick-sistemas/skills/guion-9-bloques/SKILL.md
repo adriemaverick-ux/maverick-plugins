@@ -1,7 +1,9 @@
 ---
 name: guion-9-bloques
-description: 'Plantilla oficial de guiones de Maverick (sirve para todos los formatos de Reel o Short: Kallaway, cámara completa en trípode + overlays, Comparación, Raw content) basada en el esqueleto de 9 bloques - gancho, punto de no retorno, bloque 1, gancho 2, bloque 2, gancho 3, bloque 3, cierre y CTA. El hook llama al ICP con su rubro y el punto de no retorno hace que el dueño se lo note. Usar al escribir cualquier guion de Reel, Short o video de Maverick. Gatillos - "guion", "script", "plantilla de guion", "9 bloques", "pieza", "hook".'
+description: 'Plantilla oficial de guiones de Maverick (para todos los formatos de Reel o Short: Kallaway, cámara completa con overlays, Comparación, Raw content) con el esqueleto de 9 bloques: gancho, punto de no retorno, bloque 1, gancho 2, bloque 2, gancho 3, bloque 3, cierre y CTA. El hook llama al ICP con su rubro. Usar al escribir cualquier guion de Reel, Short o video de Maverick. Gatillos - "guion", "script", "9 bloques", "pieza", "hook".'
 ---
+
+> **⭐ Hook visual (Adrie, 2026-12-01):** el título en pantalla **no es genérico** (si sirve en otro video, se rehace), **no repite la voz sino que la completa** y **despierta dolor y curiosidad a la vez** (nombra algo concreto que el dueño pierde o regala y deja un hueco que la voz cierra). Se entregan 3 títulos con su pareja hablada. Regla completa y pruebas: skill `reglas-guiones-marca-personal`.
 
 > **⭐ Regla permanente (Adrie, 2026-11-23):** todo guion de su marca personal suena a **una conversación real entre personas**, no a texto hecho para sacar vistas: situaciones reconocibles, opiniones claras, sin dramatismo ni lenguaje de IA, sin tutorial ni venta en cada video, sin fingir experiencia operativa (escenas hipotéticas) y **sin repetir en voz el hook que ya va en pantalla**. Ver la skill `reglas-guiones-marca-personal`.
 

@@ -58,3 +58,20 @@ Adrie **no lee guiones completos**: los usa de referencia y los cuenta con sus p
 - **Shorts:** igual que Reels. Gancho en la primera frase, sin saludo. Probar que la última línea enlace con la primera (bucle) [truco de guías, sin medir]. Pueden durar hasta 3 min desde oct-2024, pero los 55 a 65 s siguen por decisión de Adrie. Las guías dan 130 a 180 palabras para 60 s y no coinciden: medir hablando.
 - **CTA en YouTube:** dominio corto dicho en voz, enlace en el perfil y video relacionado; nada de «Comenta X» (eso queda para IG y FB).
 - **Evidencia:** no hay estudio que compare guion literal con viñetas en YouTube; las cifras de retención de los blogs varían mucho; no hay fuentes de creadores hispanos [vacío de evidencia].
+
+## Hook visual: el título en pantalla (regla permanente, 2026-12-01)
+Adrie pidió que los títulos, o sea los hooks visuales, **no sean genéricos y compaginen bien con el hook verbal, despertando curiosidad y dolor.** Aplica a Reels, anuncios, Shorts y yapping.
+
+1. **Específico, nunca genérico.** Si el título serviría igual en otro video o en otro rubro («COSTOS OCULTOS», «TU PRECIO», «ERROR COMÚN», «LA VERDAD SOBRE…»), se rechaza. Lleva un objeto, una escena o una pérdida concreta **de este video**.
+2. **Compagina con la voz sin repetirla.** Título y frase hablada son un par: el título abre la herida o la pregunta, y la voz la continúa con la escena o la cuenta. Prueba: leídos seguidos suenan a una sola idea en dos partes, no a la misma frase dos veces ni a dos temas distintos. (En yapping el hook va solo en pantalla y la voz arranca desde ahí.)
+3. **Dolor y curiosidad a la vez.** Nombra algo que el dueño pierde, regala o esconde (dolor) y deja un hueco que solo la voz cierra (curiosidad): «¿qué repaso?», «¿qué número?». Dolor sin hueco es una queja; hueco sin dolor es clickbait.
+4. **Corto y directo.** 4 a 8 palabras, dos líneas como máximo, con el rubro o el objeto concreto cerca del inicio y entendible sin sonido. Sigue vigente la regla del 2026-11-19: crudo y sin «cifra + pregunta».
+5. **Cinco pruebas antes de aprobar:** ¿sirve en otro video? (si sí, rehacer) · ¿repite la voz? (si sí, rehacer) · ¿nombra algo concreto que se pierde? · ¿deja una pregunta que la voz contesta? · ¿se entiende sin audio?
+6. **Entrega:** 3 títulos por guion, cada uno con su pareja hablada; elige Adrie.
+
+**Ejemplos para calibrar (de Claude, no aprobados por Adrie):**
+- Voz: «Tu empresa de control de plagas puede estar regalando unas 100 horas al mes en repasos que nadie cobra.» → flojo: «COSTOS OCULTOS» · mejor: «EL REPASO QUE NADIE COBRA».
+- Voz: «Dueño de empresa de control de plagas: el precio que mandas por WhatsApp, ¿lo calculaste o lo inventaste?» → flojo: «PRECIOS» · mejor: «EL NÚMERO QUE ESCRIBES, BORRAS Y BAJAS».
+- Voz: «¿Sabes hasta cuánto puedes bajar el precio sin perder dinero?» → flojo: «DESCUENTOS» · mejor: «ESE DESCUENTO SALE DE TU BOLSILLO».
+
+**Evidencia:** [decisión de Adrie, 2026-12-01], apoyada en sus reglas anteriores (hooks crudos del 2026-11-19 y no repetir en voz el hook escrito). No hay estudio que mida títulos con y sin pareja verbal; la prueba es la retención a los 3 s de cada par.
