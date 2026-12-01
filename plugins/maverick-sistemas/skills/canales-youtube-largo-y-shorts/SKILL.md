@@ -17,6 +17,9 @@ Usar YouTube como biblioteca de confianza y búsqueda (video largo) y como descu
 6. **Enlace:** si la cuenta lo permite, añadir el largo como «video relacionado» del Short en YouTube Studio; el inicio del largo debe cumplir la promesa del Short.
 7. **Revisar:** Studio > Analítica, por formato por separado.
 
+## Cómo se entrega el guion (híbrido, Adrie, 2026-12-01)
+Adrie no lee guiones completos: los cuenta con sus palabras. **Largo:** gancho literal de los primeros 15 s + mapa por bloques (contexto, secciones, cierre) con una nota de **qué se ve en pantalla** por bloque + cierre y CTA literales; sin intro llamativa. **Short:** gancho literal en la primera frase, mapa de 3 a 5 viñetas y cierre literal; probar que la última línea enlace con la primera. Cifras, límites honestos y rótulos siempre literales. Redactado entero solo si lo pide. Regla madre y evidencia: skill `reglas-guiones-marca-personal`.
+
 ## Plantillas listas
 - Título largo: `[Problema en lenguaje de dueño]: [resultado práctico]`.
 - Descripción: `[1-2 líneas con el problema y la solución]. Si este paso se pierde en tu empresa, cuéntame cómo lo llevas hoy: [enlace WhatsApp]. 00:00 [capítulo] ...`

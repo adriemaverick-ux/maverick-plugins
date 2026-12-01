@@ -41,7 +41,7 @@ PASO PRÁCTICO (10-40 s): [regla o ficha en el gráfico animado]  -> [Ejemplo fi
 CTA (final): Si este paso se pierde en tu empresa, cuéntame cómo lo llevas hoy.
 Texto en pantalla: [4-8 palabras]   Subtítulos: propios, revisados
 ```
-**Video largo YouTube (duración la decide la pregunta)**
+**Video largo YouTube (duración la decide la pregunta; entrega híbrida: gancho y cierre literales, bloques como mapa con nota de qué se ve; ver `canales-youtube-largo-y-shorts`)**
 1. Promesa clara en ~15 s. 2. Problema con caso realista sin datos de cliente. 3. Flujo dibujado paso a paso. 4. Error común y objeción. 5. Límites. 6. CTA único. 7. Capítulos y descripción con la frase que teclearía el dueño.
 
 **Ejemplo (ficticio):** «La consulta llegó mientras todos trabajaban. ¿Quién sabe si terminó en cita?» -> tres estados en papel: nueva, respondida, agendada -> CTA estándar.
