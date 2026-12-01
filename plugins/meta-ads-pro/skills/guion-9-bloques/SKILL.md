@@ -3,6 +3,8 @@ name: guion-9-bloques
 description: 'Plantilla oficial de guiones de Maverick (Formato C: pizarra estática larga que Adrie desliza, con su cara en una burbuja redonda) basada en el esqueleto de 9 bloques - gancho, punto de no retorno, bloque 1, gancho 2, bloque 2, gancho 3, bloque 3, cierre y CTA. El hook llama al ICP con su rubro y el punto de no retorno hace que el dueño se lo note. Usar al escribir cualquier guion de Reel, Short o video de Maverick. Gatillos - "guion", "script", "plantilla de guion", "9 bloques", "pieza", "hook".'
 ---
 
+> **⭐ Guion híbrido (Adrie, 2026-12-01):** Adrie no lee guiones completos: los cuenta con sus palabras. Siguen **literales** el hook, el punto de no retorno, las frases fijas, el cierre, el CTA, las cifras y los rótulos (por ejemplo «historia ilustrativa con IA»); lo que va entre ellas se entrega como **idea en una línea**. En un anuncio, todo lo que sea afirmación, límite honesto o promesa va literal para poder revisarlo antes de publicar. El guion redactado entero solo si lo pide o si hace falta para una voz de IA.
+
 # Guion de 9 bloques
 
 Fuente de verdad en la bóveda: `03 - Go-to-market/Plantilla de guion de 9 bloques` (hoja en blanco, tabla de bloques y reglas) y `Biblioteca de ejemplos/Ejemplos/Reel - Franco Aguilar - Plantilla de guion de 9 bloques`. Primer uso: `Guion pieza 1 - Cotización sin seguimiento`. **Leer antes de escribir.**

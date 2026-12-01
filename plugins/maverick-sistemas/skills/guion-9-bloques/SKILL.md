@@ -5,6 +5,8 @@ description: 'Plantilla oficial de guiones de Maverick (sirve para todos los for
 
 > **⭐ Regla permanente (Adrie, 2026-11-23):** todo guion de su marca personal suena a **una conversación real entre personas**, no a texto hecho para sacar vistas: situaciones reconocibles, opiniones claras, sin dramatismo ni lenguaje de IA, sin tutorial ni venta en cada video, sin fingir experiencia operativa (escenas hipotéticas) y **sin repetir en voz el hook que ya va en pantalla**. Ver la skill `reglas-guiones-marca-personal`.
 
+> **⭐ Guion híbrido (Adrie, 2026-12-01):** Adrie no lee guiones completos: los cuenta con sus palabras. Siguen **literales** el hook, el punto de no retorno, las frases fijas, el cierre, el CTA, las cifras y los rótulos; lo que va entre ellas (la situación, el ejemplo, cómo explica el paso) se entrega como **idea en una línea**, no como texto. En la tabla de escenas, la columna «voz» lleva el texto exacto solo en esos puntos. El guion redactado entero solo si lo pide. Detalle en `reglas-guiones-marca-personal`.
+
 # Guion de 9 bloques
 
 Fuente de verdad en la bóveda: `03 - Go-to-market/Plantilla de guion de 9 bloques` (hoja en blanco, tabla de bloques y reglas) y `Biblioteca de ejemplos/Ejemplos/Reel - Franco Aguilar - Plantilla de guion de 9 bloques`. Primer uso: `Guion pieza 1 - Cotización sin seguimiento`. **Leer antes de escribir.**

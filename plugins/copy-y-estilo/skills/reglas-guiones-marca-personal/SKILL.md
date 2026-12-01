@@ -39,3 +39,16 @@ La marca de Adrie se dirige **exclusivamente a dueños de empresas de control de
 - **Sin lifestyle ni vida privada de Adrie**: la conexión emocional se construye con ideas, opiniones, historias y comprensión del empresario.
 
 **Principio central:** la marca vende la aspiración de construir una empresa que te dé más libertad; los productos ofrecen soluciones específicas para acercarte a ese resultado.
+
+## Guion híbrido: gancho y cierre literales, medio como mapa (regla permanente, 2026-12-01)
+Adrie **no lee guiones completos**: los usa de referencia y los cuenta con sus propias palabras, porque un texto leído suena a texto leído y deja de ser él. Por eso todo guion se entrega así:
+
+1. **Gancho literal.** El hook se dice tal cual (en yapping va solo en pantalla). Cuando el sistema pide 3 versiones, las 3 van escritas.
+2. **Mapa del medio.** 3 a 5 viñetas de una línea: la escena, el golpe, el giro y la idea que cierra. Nada de párrafos redactados para leer. Solo si una frase es clave, se marca como «frase ancla» para que la diga igual.
+3. **Cierre y CTA literales.** También van literales las **cifras, el límite honesto, los rótulos** (por ejemplo «historia ilustrativa con IA») y las **frases fijas** de `guion-9-bloques`: eso no se improvisa. Lo que va entre ellas (la situación, el ejemplo, cómo explica el paso) va como idea.
+4. **Teleprompter** solo para gancho, cierre y las viñetas, en letra grande y pocas líneas; nunca el texto corrido.
+5. **Si al hablar dice algo mejor, esa toma gana** (la última repetición manda).
+6. **El guion completo no se entrega por defecto.** Se escribe completo por dentro para cuadrar la duración (55 a 65 s) y pasar las pruebas anti-IA, y se entrega comprimido. Se entrega redactado entero solo si Adrie lo pide, o si hace falta para una voz de IA, un doblaje o una revisión de afirmaciones.
+7. **Variedad:** el mapa no puede ser siempre «imagínate… → sube la tensión → frase irónica». Cambiar motor, escena y giro entre videos.
+
+**Evidencia (búsqueda del 2026-12-01):** no hay estudio serio que compare guion completo contra sin guion en video corto; las guías de creadores (blogs de herramientas, no encuestas) coinciden en el híbrido: gancho y cierre escritos, medio en puntos clave. Ali Abdaal dice que guionizó casi todo al empezar. No hay fuente fiable sobre Hormozi, MrBeast ni Gary Vaynerchuk. [consenso débil, decisión de Adrie]. **Prueba propia pendiente:** grabar el mismo tema leído y contado con mapa, y comparar la retención a los 3 s y al final.
